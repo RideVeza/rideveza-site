@@ -9,6 +9,7 @@
 //
 // slug MUST match the filename (without .html). It becomes the URL: /newsletters/<slug>.
 export const editions = [
+  { slug: "2026-12-07", title: "Week of December 7, 2026" },
   { slug: "2026-11-23", title: "Week of November 23, 2026" },
   { slug: "2026-10-19", title: "Week of October 19, 2026" },
   { slug: "2026-10-12", title: "Week of October 12, 2026" },
